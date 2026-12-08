@@ -47,7 +47,7 @@ export const restaurant = {
   slogan: "Where Heritage Meets Culinary Curiosity.",
   description: "Single-sitting private omakase dining in a historic 1923 Black & White colonial estate in Sembawang, Singapore. Cherished Hainanese family recipes studied, perfected and elevated by Chef Ian.",
   url: ORIGIN,
-  image: [ORIGIN + "/assets/og-home.jpg", ORIGIN + "/assets/experience/house-dusk.jpg"],
+  image: [ORIGIN + "/assets/og-home.jpg", ORIGIN + "/assets/experience/house-front-dusk.jpg"],
   logo: ORIGIN + "/assets/logo.jpg",
   telephone: "+6580710506",
   address: {

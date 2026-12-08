@@ -5,3 +5,7 @@ house-dusk.jpg     the house at dusk, cropped 4:5 for the About timeline   (sent
 living-hall.jpg    the living hall in evening light, Home "Pre-Dinner Drinks"   (sent by the client 2026-11-20)
 table-setting.jpg  a place setting with a rose napkin, Home "The Omakase Table" (sent by the client 2026-11-20)
 house-dusk-wide.jpg  the same dusk photo uncropped, Home "The Arrival"            (sent by the client 2026-11-20)
+house-front-dusk.jpg  Ian's front photo of the house (WhatsApp, 2026-12-03), sky replaced with a sunset and the light warmed;
+                      only the sky and the window/porch glow come from the AI edit, everything else is Ian's own pixels.
+                      Home "The Arrival" and the About timeline. Original: client-photos/house-front-day-original.webp
+table-setting-2.jpg   Ian's new place setting with the rose napkin on the striped runner (2026-12-03), Home "The Omakase Table"

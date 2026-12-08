@@ -238,7 +238,7 @@ export default function HomePage() {
               </div>
               <div className="exp__row">
                 <article className="ecard">
-                  <img src="/assets/experience/house-dusk.jpg?v=2" alt="The Black and White colonial house at dusk, its windows lit" loading="lazy" style={{ objectPosition: "62% 50%" }} />
+                  <img src="/assets/experience/house-front-dusk.jpg" alt="The Black and White colonial house at sunset, its windows and porch lit" loading="lazy" style={{ objectPosition: "42% 50%" }} />
                   <div className="ecard__body">
                     <h3>
                       The Arrival
@@ -260,7 +260,7 @@ export default function HomePage() {
                   </div>
                 </article>
                 <article className="ecard">
-                  <img src="/assets/experience/table-setting.jpg" alt="A place setting on the wooden dining table, with a red napkin folded into a rose" loading="lazy" />
+                  <img src="/assets/experience/table-setting-2.jpg" alt="A place setting with a napkin folded into a rose, on a woven mat and a striped table runner" loading="lazy" style={{ objectPosition: "50% 60%" }} />
                   <div className="ecard__body">
                     <h3>
                       The Omakase Table

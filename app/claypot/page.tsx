@@ -348,7 +348,7 @@ export default function ClaypotPage() {
                   <strong>
                     “Rent or Keep The Pot”
                   </strong>
-                  {" release, prepared and delivered in an authentic Japanese Ginpo Donabe. You just need to warm it up straight on the stove."}
+                  {" release, prepared and delivered in an authentic Japanese Ginpo Donabe for this festive season. You just need to warm it up straight on the stove."}
                 </span>
               </label>
             </div>

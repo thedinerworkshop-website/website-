@@ -236,7 +236,7 @@ export default function AboutPage() {
             <article className="ch ch--l">
               <span className="ch__dot" aria-hidden="true"></span>
               <div className="ch__img">
-                <img src="/assets/experience/house-dusk.jpg?v=2" alt="The Dinerworkshop’s Black and White colonial house at dusk, its windows lit" loading="lazy" />
+                <img src="/assets/experience/house-front-dusk.jpg" alt="The Dinerworkshop’s Black and White colonial house at sunset, its windows and porch lit" loading="lazy" style={{ objectPosition: "55% 50%" }} />
               </div>
               <div className="ch__text">
                 <h3>
